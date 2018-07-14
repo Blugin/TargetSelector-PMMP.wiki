@@ -6,7 +6,8 @@ __A plugin for [PMMP](https://pmmp.io) :: Implement target selector in PMMP!__
 [![download](https://img.shields.io/github/downloads/PresentKim/TargetSelector-PMMP/total.svg?label=Download)](../../releases/latest)
 
 ## What is this?   
-Target Selector is plugin that implement target selector in PMMP.
+Target Selector is plugin that implement target selector in PMMP.  
+More description of target selector Link : [Commands#Target_selectors](https://minecraft.gamepedia.com/Commands#Target_selectors)
   
 You can see player inventory and modify too.  
 Inventory monitor will be sync with player inventory.  
@@ -17,6 +18,9 @@ Inventory monitor will be sync with player inventory.
   - [x] @p (nearest player)
   - [x] @r (random player)
   - [x] @a (all players)
+  - [ ] @e (all entities)
+  - [ ] @s (the entity executing the command)
+  - [ ] Target selector arguments
 - [x] Support configurable things  
 - [x] Check that the plugin is not latest version  
   - [x] If not latest version, show latest release download url  
